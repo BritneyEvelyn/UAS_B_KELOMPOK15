@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="main.java.controller.LayananTableController" spacing="16" styleClass="content"
+      stylesheets="@css/style.css">
+    <padding><Insets top="34" right="38" bottom="34" left="38"/></padding>
+    <Label text="DATA MASTER" styleClass="eyebrow"/>
+    <Label text="Layanan" styleClass="page-title"/>
+    <Label text="Jenis layanan pemeriksaan dan harga." styleClass="page-description"/>
+    <TableView fx:id="layananTable" styleClass="patient-table" prefHeight="460" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="jenisColumn" text="Jenis Layanan" prefWidth="320"/>
+            <TableColumn fx:id="hargaColumn" text="Harga" prefWidth="220"/>
+        </columns>
+    </TableView>
+</VBox>

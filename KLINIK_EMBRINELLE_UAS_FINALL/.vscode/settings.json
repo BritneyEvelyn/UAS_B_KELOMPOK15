@@ -1,0 +1,19 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Users\\Britney E\\OneDrive\\Documents\\Java UNTAR\\JavaFX MVC\\javafx-sdk-27\\lib\\javafx.base.jar",
+        "c:\\Users\\Britney E\\OneDrive\\Documents\\Java UNTAR\\JavaFX MVC\\javafx-sdk-27\\lib\\javafx.controls.jar",
+        "c:\\Users\\Britney E\\OneDrive\\Documents\\Java UNTAR\\JavaFX MVC\\javafx-sdk-27\\lib\\javafx.fxml.jar",
+        "c:\\Users\\Britney E\\OneDrive\\Documents\\Java UNTAR\\JavaFX MVC\\javafx-sdk-27\\lib\\javafx.graphics.jar",
+        "c:\\Users\\Britney E\\OneDrive\\Documents\\Java UNTAR\\JavaFX MVC\\javafx-sdk-27\\lib\\javafx.media.jar",
+        "c:\\Users\\Britney E\\OneDrive\\Documents\\Java UNTAR\\JavaFX MVC\\javafx-sdk-27\\lib\\javafx.swing.jar",
+        "c:\\Users\\Britney E\\OneDrive\\Documents\\Java UNTAR\\JavaFX MVC\\javafx-sdk-27\\lib\\javafx.web.jar",
+        "c:\\Users\\Britney E\\OneDrive\\Documents\\Java UNTAR\\JavaFX MVC\\javafx-sdk-27\\lib\\javafx-swt.jar",
+        "c:\\Users\\Britney E\\OneDrive\\Documents\\Java UNTAR\\JavaFX MVC\\javafx-sdk-27\\lib\\jdk.jsobject.jar",
+        "c:\\Users\\Britney E\\OneDrive\\Documents\\Java UNTAR\\JavaFX MVC\\javafx-sdk-27\\lib\\jfx.incubator.input.jar",
+        "c:\\Users\\Britney E\\OneDrive\\Documents\\Java UNTAR\\JavaFX MVC\\javafx-sdk-27\\lib\\jfx.incubator.richtext.jar",
+        "c:\\Users\\Britney E\\OneDrive\\Documents\\Java UNTAR\\JavaFX MVC\\javafx-sdk-27\\lib\\postgresql-42.7.14 (1).jar"
+    ]
+}
